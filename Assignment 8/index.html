@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+
+<body>
+    <nav class="navbar bg-white shadow">
+        <div class="container">
+            <div class="title d-flex flex-wrap gap-3">
+                <div class="title-icon mt-2 ms-4">
+                    <i class="fa-solid fa-utensils text-white my-3 mx-3 fs-5"></i>
+                </div>
+                <div class="title-text">
+                    <a class="navbar-brand text-capitalize fs-4 fw-bold mb-0 p-0 d-block mt-2">what's for dinner</a>
+                    <p class="fs-14 text-secondary mt-0">Your daily mail inspiration</p>
+                </div>
+            </div>
+            <div class="right-nav d-flex flex-wrap gap-3 align-items-center">
+                <div class="icons">
+                    <i class="fa-solid fa-bookmark me-2 fs-5 text-secondary"></i>
+                    <i class="fa-solid fa-clock-rotate-left mx-3 fs-5 text-secondary"></i>
+                    <i class="fa-solid fa-gear mx-2 fs-5 text-secondary"></i>
+                </div>
+                <div class="pic me-4 cursor-pointer">
+                    <img src="./Assets/Images/avatar1-img.jpg" alt="person image">
+                </div>
+            </div>
+        </div>
+    </nav>
+    <section class="main-section vh-100 pt-3">
+        <div class="container p-4">
+            <div class="card rounded-4 overflow-hidden shadow">
+                <div class="row g-0">
+                    <div class="left-side col-md-5 position-relative overflow-hidden">
+                        <span class="rate badge text-bg-light position-absolute top-0 start-0 rounded-5 py-2 px-3 m-3"
+                            style="z-index:3">
+                            <i class="fa-solid fa-star text-warning fs-6"></i>
+                            <span class="fw-semibold fs-6" id="rating">4.6</span>
+                            <span class="fs-14 text-secondary fw-lighter" id="reviews">(421 reviews)</span>
+                        </span>
+
+                        <img src="..." id="recipeImg"
+                            alt="...">
+
+                        <div class="details position-absolute bottom-0 start-0 end-0 m-3 p-3 rounded-4 z-3 bg-white">
+                            <div class="row text-center g-0">
+                                <div class="col">
+                                    <i class="fa-solid fa-clock fs-4" style="color:#ff6b00"></i>
+                                    <p class="text-secondary fs-14 mb-0 mt-1">Prep Time</p>
+                                    <p class="fw-bold mb-0" id="prepTime">15 min</p>
+                                </div>
+                                <div class="col">
+                                    <i class="fa-solid fa-fire-burner fs-4" style="color:#ef4444"></i>
+                                    <p class="text-secondary fs-14 mb-0 mt-1">Cook Time</p>
+                                    <p class="fw-bold mb-0" id="cookTime">20 min</p>
+                                </div>
+                                <div class="col">
+                                    <i class="fa-solid fa-users fs-4" style="color:#3b82f6"></i>
+                                    <p class="text-secondary fs-14 mb-0 mt-1">Servings</p>
+                                    <p class="fw-bold mb-0" id="servings">4 people</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="right-side col-md-7">
+                        <div class="card-body">
+                            <div class="info mx-4 mt-4">
+                                <span
+                                    class="badge rounded-pill text-bg-success bg-opacity-25 text-success fw-semibold fs-12 text-capitalize px-2 me-2"
+                                    id="difficulty">easy</span>
+                                <span
+                                    class="badge rounded-pill text-bg-primary bg-opacity-25 text-primary fw-semibold fs-12 text-capitalize px-2 "
+                                    id="cuisine">american</span>
+                            </div>
+                            <div
+                                class="recipe-title mx-4 mt-2 d-flex flex-wrap justify-content-between align-items-start">
+                                <div class="title-text">
+                                    <h3 class="fw-bold text-capitalize fs-36" id="recipeName">classic beef burger</h3>
+                                    <p class="fs-18 text-secondary" id="recipeDesc">Juicy homemade burger with all the
+                                        fixings</p>
+                                </div>
+                                <div class="title-icons d-flex flex-wrap gap-2">
+                                    <div class="icon main-color fs-5"><i class="fa-solid fa-bookmark mx-3 my-3"></i>
+                                    </div>
+                                    <div class="icon main-color fs-5"><i class="fa-solid fa-share-nodes mx-3 my-3"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="recipe-details m-4">
+                                <!-- Nav Section -->
+                                <ul class="nav nav-underline justify-content-evenly recipe-tabs" role="tablist">
+                                    <li class="nav-item">
+                                        <a class="nav-link active" href="#" data-bs-toggle="tab"
+                                            data-bs-target="#ingredients">
+                                            <i class="fa-solid fa-list-check me-2"></i><span
+                                                class="text-capitalize fw-semibold">ingredients</span>
+                                        </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="#" data-bs-toggle="tab"
+                                            data-bs-target="#instructions">
+                                            <i class="fa-solid fa-book-open me-2"></i><span
+                                                class="text-capitalize fw-semibold">instructions</span>
+                                        </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="#" data-bs-toggle="tab" data-bs-target="#nutrition">
+                                            <i class="fa-solid fa-chart-pie me-2"></i><span
+                                                class="text-capitalize fw-semibold">nutrition</span>
+                                        </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="#" data-bs-toggle="tab" data-bs-target="#tips">
+                                            <i class="fa-solid fa-lightbulb me-2"></i><span
+                                                class="text-capitalize fw-semibold">chef's tips</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                                <!-- Section Details -->
+                                <div class="tab-content overflow-y-auto">
+                                    <!-- Ingredients Section -->
+                                    <div class="ingredients tab-pane fade show active rounded-4" id="ingredients">
+                                        <div class="pt-4 pb-2 mt-4">
+                                            <ul id="ingredientsList"></ul>
+                                        </div>
+                                    </div>
+                                    <!-- Instructions Section -->
+                                    <div class="instructions tab-pane fade rounded-4" id="instructions">
+                                        <div class="mt-5">
+                                            <ul id="instructionsList"></ul>
+                                        </div>
+                                    </div>
+                                    <!-- Nutrition Section -->
+                                    <div class="nutrition tab-pane fade rounded-4" id="nutrition">
+                                        <div class="row g-3 mt-1">
+
+                                            <div class="col-md-6">
+                                                <div
+                                                    class="nutrition-card d-flex align-items-center justify-content-between p-3 rounded-4">
+                                                    <div class="d-flex align-items-center gap-2">
+                                                        <div class="nutrition-icon d-flex align-items-center justify-content-center rounded-3"
+                                                            style="background-color:#ffedd4; color:#ff6b00">
+                                                            <i class="fa-solid fa-fire"></i>
+                                                        </div>
+                                                        <span class="text-secondary-emphasis fw-medium">Calories</span>
+                                                    </div>
+                                                    <span class="fw-bold fs-5" id="calories">650 kcal</span>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-md-6">
+                                                <div
+                                                    class="nutrition-card d-flex align-items-center justify-content-between p-3 rounded-4">
+                                                    <div class="d-flex align-items-center gap-3">
+                                                        <div class="nutrition-icon d-flex align-items-center justify-content-center rounded-3"
+                                                            style="background-color:#dbeafe; color:#2563eb">
+                                                            <i class="fa-solid fa-dumbbell"></i>
+                                                        </div>
+                                                        <span class="text-secondary-emphasis fw-medium">Protein</span>
+                                                    </div>
+                                                    <span class="fw-bold fs-5" id="protein">38g</span>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-md-6">
+                                                <div
+                                                    class="nutrition-card d-flex align-items-center justify-content-between p-3 rounded-4">
+                                                    <div class="d-flex align-items-center gap-3">
+                                                        <div class="nutrition-icon d-flex align-items-center justify-content-center rounded-3"
+                                                            style="background-color:#fef9c2; color:#d08700">
+                                                            <i class="fa-solid fa-wheat-awn"></i>
+                                                        </div>
+                                                        <span
+                                                            class="text-secondary-emphasis fw-medium">Carbohydrates</span>
+                                                    </div>
+                                                    <span class="fw-bold fs-5" id="carbs">42g</span>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-md-6">
+                                                <div
+                                                    class="nutrition-card d-flex align-items-center justify-content-between p-3 rounded-4">
+                                                    <div class="d-flex align-items-center gap-3">
+                                                        <div class="nutrition-icon d-flex align-items-center justify-content-center rounded-3"
+                                                            style="background-color:#ffe2e2; color:#e7000b">
+                                                            <i class="fa-solid fa-droplet"></i>
+                                                        </div>
+                                                        <span class="text-secondary-emphasis fw-medium">Fat</span>
+                                                    </div>
+                                                    <span class="fw-bold fs-5" id="fat">35g</span>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-md-6">
+                                                <div
+                                                    class="nutrition-card d-flex align-items-center justify-content-between p-3 rounded-4">
+                                                    <div class="d-flex align-items-center gap-3">
+                                                        <div class="nutrition-icon d-flex align-items-center justify-content-center rounded-3"
+                                                            style="background-color:#dcfce7; color:#00a63e">
+                                                            <i class="fa-solid fa-seedling"></i>
+                                                        </div>
+                                                        <span class="text-secondary-emphasis fw-medium">Fiber</span>
+                                                    </div>
+                                                    <span class="fw-bold fs-5" id="fiber">2g</span>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-md-6">
+                                                <div
+                                                    class="nutrition-card d-flex align-items-center justify-content-between p-3 rounded-4">
+                                                    <div class="d-flex align-items-center gap-3">
+                                                        <div class="nutrition-icon d-flex align-items-center justify-content-center rounded-3"
+                                                            style="background-color:#fce7f3; color:#e60076">
+                                                            <i class="fa-solid fa-cube"></i>
+                                                        </div>
+                                                        <span class="text-secondary-emphasis fw-medium">Sodium</span>
+                                                    </div>
+                                                    <span class="fw-bold fs-5" id="sodium">920mg</span>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <!-- Chef tips -->
+                                    <div class="tips tab-pane fade rounded-4" id="tips">
+                                        <div class="pt-4">
+                                            <ul class="list-unstyled mb-0" id="tipsList"></ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="recipe-footer border-top pt-4 mt-3">
+                                    <button
+                                        class="btn-try d-flex align-items-center gap-2 text-white fw-semibold border-0 rounded-4 px-4 py-3" id="tryBtn" onclick="tryAnotherRecipe()">
+                                        <i class="fa-solid fa-rotate"></i>
+                                        Try Another Recipe
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>

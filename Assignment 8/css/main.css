@@ -1,0 +1,181 @@
+.fs-14 {
+    font-size: .875rem;
+}
+
+.fs-12 {
+    font-size: .75rem;
+}
+
+.fs-18 {
+    font-size: 1.125rem;
+}
+
+.fs-36 {
+    font-size: 2.25rem;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.main-color {
+    color: #FF5D00;
+}
+
+/* NavBar Style */
+.navbar {
+    border-bottom: 1px solid #FFEDD4;
+}
+
+.navbar .title-icon {
+    width: 3.125rem;
+    height: 3.125rem;
+    border-radius: 50%;
+    background-color: #FF5D00;
+}
+
+.title-text {
+    line-height: 1.3;
+}
+
+.navbar .pic img {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    border: 2px solid #FFB86A;
+
+}
+
+.navbar .right-nav .icons i {
+    transition: color 0.1s ease;
+}
+
+.navbar .right-nav .icons i:hover {
+    color: #FF5D00 !important;
+}
+.main-section{
+    background-color: #FFFBEA;
+}
+.left-side {
+    min-height: 300px;  
+}
+
+.left-side img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.main-section .card{
+    border: 2px solid #FFEDD4;
+    width: 95%;
+    margin: 0 auto;
+}
+.main-section .right-side .icon {
+    width: 3.125rem;
+    height: 3.125rem;
+    background-color: #FFEDD4;
+    border-radius: .625rem;
+    transition: background-color 0.2s ease;
+}
+
+.main-section .right-side .icon:hover {
+    background-color: #FFD7A8;
+}
+
+.recipe-tabs {
+    --bs-nav-underline-link-active-color: #ff5a00;
+    --bs-nav-underline-border-width: 2px;
+    --bs-nav-underline-gap: 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.recipe-tabs .nav-link {
+    color: #6b7280;
+    padding: 14px 16px;
+    margin-bottom: -1px;
+    border-bottom: 2px solid transparent;
+    transition: color .2s, border-color .2s;
+}
+
+.recipe-tabs .nav-link:hover {
+    color: #364153;
+    border-bottom-color: transparent;
+}
+
+.recipe-tabs .nav-link.active {
+    color: #ff5a00;
+    border-bottom-color: #ff5a00;
+}
+
+.recipe-details .ingredients {
+    background: linear-gradient(135deg, #fff5e6, #fffdf5);
+}
+
+.recipe-details .ingredients .number {
+    width: 25px;
+    height: 25px;
+    background-color: #ff6b00;
+    color: #fff;
+}
+
+.recipe-details .instructions .instructions-number {
+    width: 50px;
+    height: 50px;
+    background-color: #ff6b00;
+    color: #fff;
+}
+
+.main-section .card .right-side {
+    max-height: 90vh;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #FFDBD2 #FFF;
+}
+
+.recipe-details .tab-content {
+    height: 400px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: #FFDBD2 #FFF;
+}
+
+.recipe-details .nutrition-card {
+    background-color: #f9fafb;
+}
+
+.recipe-details .nutrition-icon {
+    width: 50px;
+    height: 50px;
+}
+
+.recipe-details .tip-item {
+    background-color: #FFFBEB;
+    border-left: 4px solid #fdc700;
+}
+
+.recipe-details .tip-check {
+    width: 20px;
+    height: 20px;
+    background-color: #e17100;
+    color: #fff;
+    font-size: .7rem;
+    flex-shrink: 0;
+}
+.recipe-details .recipe-footer {
+    border-color: #e5e7eb !important;
+}
+
+.recipe-details .btn-try {
+    background: linear-gradient(90deg, #ff6b00, #ff2d3d);
+    box-shadow: 0 6px 14px rgba(255, 91, 0, .3);
+    transition: transform .3s ease;
+}
+
+.recipe-details .btn-try:hover {
+    transform: scale(1.1);
+    background: linear-gradient(90deg, #ff5000, #e60000); 
+}
